@@ -1,0 +1,19 @@
+(base) S:\us\homework\c++\03>3_4
+Welcome to the Animal Game!
+Initializing game state...
+
+--- Main Menu ---
+1. Play a round
+2. Forget (Reset game)
+3. Quit
+Enter choice: 1
+Does it live in water? (y/n): n
+My guess is: Cat
+Is that correct? (y/n): y
+I win! I'm so smart.
+
+--- Main Menu ---
+1. Play a round
+2. Forget (Reset game)
+3. Quit
+Enter choice:
